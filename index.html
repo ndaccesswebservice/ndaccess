@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpellSpark Kids</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>🌟 SpellSpark Kids</h1>
+        <p>Listen, type, and win stars while mastering 1,500+ English words!</p>
+      </header>
+
+      <section class="hud">
+        <div>⭐ Score: <strong id="score">0</strong></div>
+        <div>🔥 Streak: <strong id="streak">0</strong></div>
+        <div>📚 Words: <strong id="word-count">0</strong></div>
+        <div>🎯 Level: <strong id="level">Easy</strong></div>
+      </section>
+
+      <section class="card">
+        <div class="mascot" aria-hidden="true">🧠🐻</div>
+        <p id="prompt">Press “Hear Word” to start!</p>
+        <input id="answer" type="text" autocomplete="off" placeholder="Type what you hear" />
+        <div class="buttons">
+          <button id="hear-btn">🔊 Hear Word</button>
+          <button id="hint-btn">💡 Hint</button>
+          <button id="check-btn">✅ Check</button>
+          <button id="next-btn">➡️ Next</button>
+        </div>
+        <p id="feedback" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
